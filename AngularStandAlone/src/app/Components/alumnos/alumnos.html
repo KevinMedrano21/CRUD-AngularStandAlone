@@ -1,0 +1,24 @@
+<table>
+    <thead>
+        <tr>
+            <td>IdAlumno</td>
+            <td>Nombre</td>
+            <td>ApellidoPaterno</td>
+            <td>ApellidoMaterno</td>
+            <td>Email</td>
+            <td>Direccion</td>
+        </tr>
+    </thead>
+    <tbody>
+
+        @for (alumno of alumnos; track alumno.idAlumno) {
+            <tr>
+                <td>{{alumno.idAlumno}}</td>
+                <td>{{alumno.nombre}}</td>
+                <td>{{alumno.apellidoPaterno}}</td>
+                <td>{{alumno.apellidoMaterno}}</td>
+                <td>{{alumno.email}}</td>
+            </tr>
+        }
+    </tbody>
+</table>
